@@ -1,0 +1,1109 @@
+# vsim -c top "+UVM_TESTNAME=basic_test" -voptargs="+acc=npr" -do "run -a; q" 
+# Start time: 14:20:27 on Feb 21,2024
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10016) Option '-L top' was detected by vlog for design-unit 'top', but was not detected by vopt. The vlog option will be ignored.
+# ** Warning: (vopt-10016) Option '-L top' was detected by vlog for design-unit 'top_sv_unit', but was not detected by vopt. The vlog option will be ignored.
+# ** Warning: (vopt-10016) Option '-L top' was detected by vlog for design-unit 'pkg1', but was not detected by vopt. The vlog option will be ignored.
+# ** Warning: (vopt-10016) Option '-L top' was detected by vlog for design-unit 'axi_intf', but was not detected by vopt. The vlog option will be ignored.
+# ** Warning: axi4_master_seq_item.sv(20): (vopt-8491) 'new' must be used to assign to a dynamic array; 'new' is not legal with a queue.
+# ** Warning: axi4_master_seq_item.sv(20): (vopt-8491) 'new' must be used to assign to a dynamic array; 'new' is not legal with a queue.
+# ** Warning: axi4_master_seq_item.sv(20): (vopt-8491) 'new' must be used to assign to a dynamic array; 'new' is not legal with a queue.
+# ** Warning: axi4_master_seq_item.sv(24): (vopt-8491) 'new' must be used to assign to a dynamic array; 'new' is not legal with a queue.
+# ** Warning: axi4_master_seq_item.sv(24): (vopt-8491) 'new' must be used to assign to a dynamic array; 'new' is not legal with a queue.
+# ** Warning: axi4_master_seq_item.sv(24): (vopt-8491) 'new' must be used to assign to a dynamic array; 'new' is not legal with a queue.
+# ** Warning: axi4_master_seq_item.sv(25): (vopt-8491) 'new' must be used to assign to a dynamic array; 'new' is not legal with a queue.
+# ** Warning: axi4_master_seq_item.sv(25): (vopt-8491) 'new' must be used to assign to a dynamic array; 'new' is not legal with a queue.
+# ** Warning: axi4_master_seq_item.sv(25): (vopt-8491) 'new' must be used to assign to a dynamic array; 'new' is not legal with a queue.
+# ** Warning: axi4_master_seq_item.sv(20): (vopt-8491) 'new' must be used to assign to a dynamic array; 'new' is not legal with a queue.
+# ** Warning: axi4_master_seq_item.sv(20): (vopt-8491) 'new' must be used to assign to a dynamic array; 'new' is not legal with a queue.
+# ** Warning: axi4_master_seq_item.sv(20): (vopt-8491) 'new' must be used to assign to a dynamic array; 'new' is not legal with a queue.
+# ** Warning: axi4_master_seq_item.sv(24): (vopt-8491) 'new' must be used to assign to a dynamic array; 'new' is not legal with a queue.
+# ** Warning: axi4_master_seq_item.sv(24): (vopt-8491) 'new' must be used to assign to a dynamic array; 'new' is not legal with a queue.
+# ** Warning: axi4_master_seq_item.sv(24): (vopt-8491) 'new' must be used to assign to a dynamic array; 'new' is not legal with a queue.
+# ** Warning: axi4_master_seq_item.sv(25): (vopt-8491) 'new' must be used to assign to a dynamic array; 'new' is not legal with a queue.
+# ** Warning: axi4_master_seq_item.sv(25): (vopt-8491) 'new' must be used to assign to a dynamic array; 'new' is not legal with a queue.
+# ** Warning: axi4_master_seq_item.sv(25): (vopt-8491) 'new' must be used to assign to a dynamic array; 'new' is not legal with a queue.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=22.
+# //  Questa Sim-64
+# //  Version 2021.1 win64 Jan 19 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading sv_std.std
+# Loading work.axi_intf(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pkg1(fast)
+# Loading work.top_sv_unit(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.top(fast)
+# Loading work.axi_intf(fast__2)
+# Loading D:/questa_sim/uvm-1.1d\win64\uvm_dpi.dll
+# run -a
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_WARNING @ 0: reporter [TPRGED] Type name 'axi4_master_driver' already registered with factory. No string-based lookup support for multiple types with the same type name.
+# UVM_WARNING @ 0: reporter [TPRGED] Type name 'axi4_master_agent' already registered with factory. No string-based lookup support for multiple types with the same type name.
+# UVM_WARNING @ 0: reporter [TPRGED] Type name 'axi4_slave_agent' already registered with factory. No string-based lookup support for multiple types with the same type name.
+# UVM_WARNING @ 0: reporter [TPRGED] Type name 'axi4_env' already registered with factory. No string-based lookup support for multiple types with the same type name.
+# UVM_WARNING @ 0: reporter [TPRGED] Type name 'basic_test' already registered with factory. No string-based lookup support for multiple types with the same type name.
+# UVM_WARNING @ 0: reporter [TPRGED] Type name 'axi4_slave_driver' already registered with factory. No string-based lookup support for multiple types with the same type name.
+# UVM_WARNING @ 0: reporter [TPRGED] Type name 'axi4_master_seq_item' already registered with factory. No string-based lookup support for multiple types with the same type name.
+# UVM_WARNING @ 0: reporter [TPRGED] Type name 'axi4_slave_seq_item' already registered with factory. No string-based lookup support for multiple types with the same type name.
+# UVM_WARNING @ 0: reporter [TPRGED] Type name 'axi4_master_sanity_sequence' already registered with factory. No string-based lookup support for multiple types with the same type name.
+# UVM_WARNING @ 0: reporter [TPRGED] Type name 'axi4_slave_sanity_sequence' already registered with factory. No string-based lookup support for multiple types with the same type name.
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test basic_test...
+# enetering into seq start of master and slave
+# UVM_INFO axi4_slave_agent.sv(24) @ 0: uvm_test_top.env.slave_agent [AGENT] Agent in place
+# entering into slave driver 
+# UVM_INFO axi4_master_agent.sv(24) @ 0: uvm_test_top.env.master_agent [AGENT] Agent in place
+# enetering into master driver
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# leaving from master driver in axi task
+# leavig for next transaction from master driver
+# enetering into master driver
+# UVM_INFO axi4_slave_sequence.sv(18) @ 4: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @800                                             
+#   clk_count                    integral             32    'h6                                              
+#   begin_time                   time                 64    0                                                
+#   end_time                     time                 64    4                                                
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO axi4_master_sequence.sv(24) @ 4: uvm_test_top.env.master_agent.master_seqr@@master_seq [transmiter sequence ] Transaction Received: ---------------------------------------------------------------------------------------------------------------
+# Name                           Type                  Size  Value                                               
+# ---------------------------------------------------------------------------------------------------------------
+# req                            axi4_master_seq_item  -     @796                                                
+#   clk_count                    integral              32    'hf                                                 
+#   data                         da(integral)          2     -                                                   
+#     [0]                        integral              16    'h43bb                                              
+#     [1]                        integral              16    'h553d                                              
+#   id                           integral              7     'hd                                                 
+#   dest                         integral              4     'h6                                                 
+#   size                         integral              6     'h2                                                 
+#   tstrb                        da(integral)          2     -                                                   
+#     [0]                        integral              2     'h3                                                 
+#     [1]                        integral              2     'h3                                                 
+#   tkeep                        da(integral)          2     -                                                   
+#     [0]                        integral              2     'h3                                                 
+#     [1]                        integral              2     'h3                                                 
+#   begin_time                   time                  64    0                                                   
+#   end_time                     time                  64    4                                                   
+#   depth                        int                   32    'd2                                                 
+#   parent sequence (name)       string                10    master_seq                                          
+#   parent sequence (full name)  string                52    uvm_test_top.env.master_agent.master_seqr.master_seq
+#   sequencer                    string                41    uvm_test_top.env.master_agent.master_seqr           
+# ---------------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# enetered ready
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# leaving from master driver in axi task
+# UVM_INFO axi4_slave_sequence.sv(18) @ 156: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @853                                             
+#   clk_count                    integral             32    'h6                                              
+#   begin_time                   time                 64    4                                                
+#   end_time                     time                 64    156                                              
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# enetered ready
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# leaving from master driver in axi task
+# UVM_INFO axi4_slave_sequence.sv(18) @ 260: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @862                                             
+#   clk_count                    integral             32    'h0                                              
+#   begin_time                   time                 64    156                                              
+#   end_time                     time                 64    260                                              
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# enetered ready
+# leaving from master driver in axi task
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# UVM_INFO axi4_slave_sequence.sv(18) @ 436: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @866                                             
+#   clk_count                    integral             32    'h9                                              
+#   begin_time                   time                 64    260                                              
+#   end_time                     time                 64    436                                              
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# leaving from master driver in axi task
+# leavig for next transaction from master driver
+# enetering into master driver
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# UVM_INFO axi4_master_sequence.sv(24) @ 532: uvm_test_top.env.master_agent.master_seqr@@master_seq [transmiter sequence ] Transaction Received: ---------------------------------------------------------------------------------------------------------------
+# Name                           Type                  Size  Value                                               
+# ---------------------------------------------------------------------------------------------------------------
+# req                            axi4_master_seq_item  -     @858                                                
+#   clk_count                    integral              32    'ha                                                 
+#   data                         da(integral)          0     -                                                   
+#   id                           integral              7     'h36                                                
+#   dest                         integral              4     'he                                                 
+#   size                         integral              6     'h4                                                 
+#   tstrb                        da(integral)          0     -                                                   
+#   tkeep                        da(integral)          0     -                                                   
+#   begin_time                   time                  64    4                                                   
+#   end_time                     time                  64    532                                                 
+#   depth                        int                   32    'd2                                                 
+#   parent sequence (name)       string                10    master_seq                                          
+#   parent sequence (full name)  string                52    uvm_test_top.env.master_agent.master_seqr.master_seq
+#   sequencer                    string                41    uvm_test_top.env.master_agent.master_seqr           
+# ---------------------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO axi4_slave_sequence.sv(18) @ 532: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @870                                             
+#   clk_count                    integral             32    'he                                              
+#   begin_time                   time                 64    436                                              
+#   end_time                     time                 64    532                                              
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# leaving from master driver in axi task
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# UVM_INFO axi4_slave_sequence.sv(18) @ 652: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @878                                             
+#   clk_count                    integral             32    'h0                                              
+#   begin_time                   time                 64    532                                              
+#   end_time                     time                 64    652                                              
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# leaving from master driver in axi task
+# UVM_INFO axi4_slave_sequence.sv(18) @ 772: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @882                                             
+#   clk_count                    integral             32    'hb                                              
+#   begin_time                   time                 64    652                                              
+#   end_time                     time                 64    772                                              
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# leaving from master driver in axi task
+# UVM_INFO axi4_slave_sequence.sv(18) @ 892: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @886                                             
+#   clk_count                    integral             32    'hf                                              
+#   begin_time                   time                 64    772                                              
+#   end_time                     time                 64    892                                              
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# enetered ready
+# leaving from master driver in axi task
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# UVM_INFO axi4_slave_sequence.sv(18) @ 1068: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @890                                             
+#   clk_count                    integral             32    'h6                                              
+#   begin_time                   time                 64    892                                              
+#   end_time                     time                 64    1068                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# leaving from master driver in axi task
+# UVM_INFO axi4_slave_sequence.sv(18) @ 1188: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @894                                             
+#   clk_count                    integral             32    'hb                                              
+#   begin_time                   time                 64    1068                                             
+#   end_time                     time                 64    1188                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# enetered ready
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# leaving from master driver in axi task
+# UVM_INFO axi4_slave_sequence.sv(18) @ 1436: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @898                                             
+#   clk_count                    integral             32    'hf                                              
+#   begin_time                   time                 64    1188                                             
+#   end_time                     time                 64    1436                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# enetered ready
+# leaving from master driver in axi task
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# UVM_INFO axi4_slave_sequence.sv(18) @ 1564: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @902                                             
+#   clk_count                    integral             32    'h0                                              
+#   begin_time                   time                 64    1436                                             
+#   end_time                     time                 64    1564                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# leaving from master driver in axi task
+# UVM_INFO axi4_slave_sequence.sv(18) @ 1684: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @906                                             
+#   clk_count                    integral             32    'h4                                              
+#   begin_time                   time                 64    1564                                             
+#   end_time                     time                 64    1684                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# leaving from master driver in axi task
+# leavig for next transaction from master driver
+# enetering into master driver
+# UVM_INFO axi4_slave_sequence.sv(18) @ 1804: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @910                                             
+#   clk_count                    integral             32    'hf                                              
+#   begin_time                   time                 64    1684                                             
+#   end_time                     time                 64    1804                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO axi4_master_sequence.sv(24) @ 1804: uvm_test_top.env.master_agent.master_seqr@@master_seq [transmiter sequence ] Transaction Received: ---------------------------------------------------------------------------------------------------------------
+# Name                           Type                  Size  Value                                               
+# ---------------------------------------------------------------------------------------------------------------
+# req                            axi4_master_seq_item  -     @874                                                
+#   clk_count                    integral              32    'hd                                                 
+#   data                         da(integral)          0     -                                                   
+#   id                           integral              7     'h2e                                                
+#   dest                         integral              4     'h5                                                 
+#   size                         integral              6     'h9                                                 
+#   tstrb                        da(integral)          0     -                                                   
+#   tkeep                        da(integral)          0     -                                                   
+#   begin_time                   time                  64    532                                                 
+#   end_time                     time                  64    1804                                                
+#   depth                        int                   32    'd2                                                 
+#   parent sequence (name)       string                10    master_seq                                          
+#   parent sequence (full name)  string                52    uvm_test_top.env.master_agent.master_seqr.master_seq
+#   sequencer                    string                41    uvm_test_top.env.master_agent.master_seqr           
+# ---------------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# leaving from master driver in axi task
+# UVM_INFO axi4_slave_sequence.sv(18) @ 1956: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @914                                             
+#   clk_count                    integral             32    'he                                              
+#   begin_time                   time                 64    1804                                             
+#   end_time                     time                 64    1956                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# enetered ready
+# leaving from master driver in axi task
+# leavig for next transaction from master driver
+# enetering into master driver
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# UVM_INFO axi4_master_sequence.sv(24) @ 2212: uvm_test_top.env.master_agent.master_seqr@@master_seq [transmiter sequence ] Transaction Received: ---------------------------------------------------------------------------------------------------------------
+# Name                           Type                  Size  Value                                               
+# ---------------------------------------------------------------------------------------------------------------
+# req                            axi4_master_seq_item  -     @918                                                
+#   clk_count                    integral              32    'h11                                                
+#   data                         da(integral)          0     -                                                   
+#   id                           integral              7     'h63                                                
+#   dest                         integral              4     'h9                                                 
+#   size                         integral              6     'h2                                                 
+#   tstrb                        da(integral)          0     -                                                   
+#   tkeep                        da(integral)          0     -                                                   
+#   begin_time                   time                  64    1804                                                
+#   end_time                     time                  64    2212                                                
+#   depth                        int                   32    'd2                                                 
+#   parent sequence (name)       string                10    master_seq                                          
+#   parent sequence (full name)  string                52    uvm_test_top.env.master_agent.master_seqr.master_seq
+#   sequencer                    string                41    uvm_test_top.env.master_agent.master_seqr           
+# ---------------------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO axi4_slave_sequence.sv(18) @ 2212: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @922                                             
+#   clk_count                    integral             32    'hc                                              
+#   begin_time                   time                 64    1956                                             
+#   end_time                     time                 64    2212                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# enetered ready
+# leaving from master driver in axi task
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# UVM_INFO axi4_slave_sequence.sv(18) @ 2412: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @930                                             
+#   clk_count                    integral             32    'hd                                              
+#   begin_time                   time                 64    2212                                             
+#   end_time                     time                 64    2412                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# leaving from master driver in axi task
+# UVM_INFO axi4_slave_sequence.sv(18) @ 2500: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @934                                             
+#   clk_count                    integral             32    'h5                                              
+#   begin_time                   time                 64    2412                                             
+#   end_time                     time                 64    2500                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# leaving from master driver in axi task
+# UVM_INFO axi4_slave_sequence.sv(18) @ 2588: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @938                                             
+#   clk_count                    integral             32    'h7                                              
+#   begin_time                   time                 64    2500                                             
+#   end_time                     time                 64    2588                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# enetered ready
+# leaving from master driver in axi task
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# UVM_INFO axi4_slave_sequence.sv(18) @ 2716: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @942                                             
+#   clk_count                    integral             32    'h4                                              
+#   begin_time                   time                 64    2588                                             
+#   end_time                     time                 64    2716                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# leaving from master driver in axi task
+# UVM_INFO axi4_slave_sequence.sv(18) @ 2804: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @946                                             
+#   clk_count                    integral             32    'he                                              
+#   begin_time                   time                 64    2716                                             
+#   end_time                     time                 64    2804                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# leaving from master driver in axi task
+# UVM_INFO axi4_slave_sequence.sv(18) @ 2892: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @950                                             
+#   clk_count                    integral             32    'h1                                              
+#   begin_time                   time                 64    2804                                             
+#   end_time                     time                 64    2892                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# leaving from master driver in axi task
+# UVM_INFO axi4_slave_sequence.sv(18) @ 2980: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @954                                             
+#   clk_count                    integral             32    'h4                                              
+#   begin_time                   time                 64    2892                                             
+#   end_time                     time                 64    2980                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# enetered ready
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# leaving from master driver in axi task
+# UVM_INFO axi4_slave_sequence.sv(18) @ 3100: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @958                                             
+#   clk_count                    integral             32    'h3                                              
+#   begin_time                   time                 64    2980                                             
+#   end_time                     time                 64    3100                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# enetered ready
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# leaving from master driver in axi task
+# leavig for next transaction from master driver
+# enetering into master driver
+# UVM_INFO axi4_slave_sequence.sv(18) @ 3300: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @962                                             
+#   clk_count                    integral             32    'hd                                              
+#   begin_time                   time                 64    3100                                             
+#   end_time                     time                 64    3300                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO axi4_master_sequence.sv(24) @ 3300: uvm_test_top.env.master_agent.master_seqr@@master_seq [transmiter sequence ] Transaction Received: ---------------------------------------------------------------------------------------------------------------
+# Name                           Type                  Size  Value                                               
+# ---------------------------------------------------------------------------------------------------------------
+# req                            axi4_master_seq_item  -     @926                                                
+#   clk_count                    integral              32    'h9                                                 
+#   data                         da(integral)          0     -                                                   
+#   id                           integral              7     'h66                                                
+#   dest                         integral              4     'h2                                                 
+#   size                         integral              6     'h9                                                 
+#   tstrb                        da(integral)          0     -                                                   
+#   tkeep                        da(integral)          0     -                                                   
+#   begin_time                   time                  64    2212                                                
+#   end_time                     time                  64    3300                                                
+#   depth                        int                   32    'd2                                                 
+#   parent sequence (name)       string                10    master_seq                                          
+#   parent sequence (full name)  string                52    uvm_test_top.env.master_agent.master_seqr.master_seq
+#   sequencer                    string                41    uvm_test_top.env.master_agent.master_seqr           
+# ---------------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# enetered ready
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# leaving from master driver in axi task
+# UVM_INFO axi4_slave_sequence.sv(18) @ 3468: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @966                                             
+#   clk_count                    integral             32    'h8                                              
+#   begin_time                   time                 64    3300                                             
+#   end_time                     time                 64    3468                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# enetered ready
+# leaving from master driver in axi task
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# UVM_INFO axi4_slave_sequence.sv(18) @ 3644: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @974                                             
+#   clk_count                    integral             32    'h9                                              
+#   begin_time                   time                 64    3468                                             
+#   end_time                     time                 64    3644                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# leaving from master driver in axi task
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# UVM_INFO axi4_slave_sequence.sv(18) @ 3740: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @978                                             
+#   clk_count                    integral             32    'he                                              
+#   begin_time                   time                 64    3644                                             
+#   end_time                     time                 64    3740                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# leaving from master driver in axi task
+# leavig for next transaction from master driver
+# enetering into master driver
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# UVM_INFO axi4_master_sequence.sv(24) @ 3836: uvm_test_top.env.master_agent.master_seqr@@master_seq [transmiter sequence ] Transaction Received: ---------------------------------------------------------------------------------------------------------------
+# Name                           Type                  Size  Value                                               
+# ---------------------------------------------------------------------------------------------------------------
+# req                            axi4_master_seq_item  -     @970                                                
+#   clk_count                    integral              32    'ha                                                 
+#   data                         da(integral)          0     -                                                   
+#   id                           integral              7     'h64                                                
+#   dest                         integral              4     'h3                                                 
+#   size                         integral              6     'h4                                                 
+#   tstrb                        da(integral)          0     -                                                   
+#   tkeep                        da(integral)          0     -                                                   
+#   begin_time                   time                  64    3300                                                
+#   end_time                     time                  64    3836                                                
+#   depth                        int                   32    'd2                                                 
+#   parent sequence (name)       string                10    master_seq                                          
+#   parent sequence (full name)  string                52    uvm_test_top.env.master_agent.master_seqr.master_seq
+#   sequencer                    string                41    uvm_test_top.env.master_agent.master_seqr           
+# ---------------------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO axi4_slave_sequence.sv(18) @ 3836: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @982                                             
+#   clk_count                    integral             32    'h2                                              
+#   begin_time                   time                 64    3740                                             
+#   end_time                     time                 64    3836                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# leaving from master driver in axi task
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# UVM_INFO axi4_slave_sequence.sv(18) @ 3940: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @990                                             
+#   clk_count                    integral             32    'h8                                              
+#   begin_time                   time                 64    3836                                             
+#   end_time                     time                 64    3940                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# enetered ready
+# leaving from master driver in axi task
+# leavig for next transaction from master driver
+# enetering into master driver
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# UVM_INFO axi4_master_sequence.sv(24) @ 4148: uvm_test_top.env.master_agent.master_seqr@@master_seq [transmiter sequence ] Transaction Received: ---------------------------------------------------------------------------------------------------------------
+# Name                           Type                  Size  Value                                               
+# ---------------------------------------------------------------------------------------------------------------
+# req                            axi4_master_seq_item  -     @986                                                
+#   clk_count                    integral              32    'hb                                                 
+#   data                         da(integral)          0     -                                                   
+#   id                           integral              7     'h51                                                
+#   dest                         integral              4     'h3                                                 
+#   size                         integral              6     'h2                                                 
+#   tstrb                        da(integral)          0     -                                                   
+#   tkeep                        da(integral)          0     -                                                   
+#   begin_time                   time                  64    3836                                                
+#   end_time                     time                  64    4148                                                
+#   depth                        int                   32    'd2                                                 
+#   parent sequence (name)       string                10    master_seq                                          
+#   parent sequence (full name)  string                52    uvm_test_top.env.master_agent.master_seqr.master_seq
+#   sequencer                    string                41    uvm_test_top.env.master_agent.master_seqr           
+# ---------------------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO axi4_slave_sequence.sv(18) @ 4148: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @994                                             
+#   clk_count                    integral             32    'hc                                              
+#   begin_time                   time                 64    3940                                             
+#   end_time                     time                 64    4148                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# leaving from master driver in axi task
+# UVM_INFO axi4_slave_sequence.sv(18) @ 4260: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @1002                                            
+#   clk_count                    integral             32    'hb                                              
+#   begin_time                   time                 64    4148                                             
+#   end_time                     time                 64    4260                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# leaving from master driver in axi task
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# UVM_INFO axi4_slave_sequence.sv(18) @ 4372: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @1006                                            
+#   clk_count                    integral             32    'ha                                              
+#   begin_time                   time                 64    4260                                             
+#   end_time                     time                 64    4372                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# enetered ready
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# leaving from master driver in axi task
+# leavig for next transaction from master driver
+# enetering into master driver
+# UVM_INFO axi4_slave_sequence.sv(18) @ 4556: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @1010                                            
+#   clk_count                    integral             32    'h8                                              
+#   begin_time                   time                 64    4372                                             
+#   end_time                     time                 64    4556                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO axi4_master_sequence.sv(24) @ 4556: uvm_test_top.env.master_agent.master_seqr@@master_seq [transmiter sequence ] Transaction Received: ---------------------------------------------------------------------------------------------------------------
+# Name                           Type                  Size  Value                                               
+# ---------------------------------------------------------------------------------------------------------------
+# req                            axi4_master_seq_item  -     @998                                                
+#   clk_count                    integral              32    'hc                                                 
+#   data                         da(integral)          0     -                                                   
+#   id                           integral              7     'h53                                                
+#   dest                         integral              4     'h5                                                 
+#   size                         integral              6     'h3                                                 
+#   tstrb                        da(integral)          0     -                                                   
+#   tkeep                        da(integral)          0     -                                                   
+#   begin_time                   time                  64    4148                                                
+#   end_time                     time                  64    4556                                                
+#   depth                        int                   32    'd2                                                 
+#   parent sequence (name)       string                10    master_seq                                          
+#   parent sequence (full name)  string                52    uvm_test_top.env.master_agent.master_seqr.master_seq
+#   sequencer                    string                41    uvm_test_top.env.master_agent.master_seqr           
+# ---------------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# leaving from master driver in axi task
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# UVM_INFO axi4_slave_sequence.sv(18) @ 4652: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @1014                                            
+#   clk_count                    integral             32    'h3                                              
+#   begin_time                   time                 64    4556                                             
+#   end_time                     time                 64    4652                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# enetered ready
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# leaving from master driver in axi task
+# UVM_INFO axi4_slave_sequence.sv(18) @ 4772: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @1022                                            
+#   clk_count                    integral             32    'h2                                              
+#   begin_time                   time                 64    4652                                             
+#   end_time                     time                 64    4772                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# enetered ready
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# leaving from master driver in axi task
+# UVM_INFO axi4_slave_sequence.sv(18) @ 4940: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @1026                                            
+#   clk_count                    integral             32    'h8                                              
+#   begin_time                   time                 64    4772                                             
+#   end_time                     time                 64    4940                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# enetered ready
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# leaving from master driver in axi task
+# leavig for next transaction from master driver
+# enetering into master driver
+# UVM_INFO axi4_slave_sequence.sv(18) @ 5044: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @1030                                            
+#   clk_count                    integral             32    'h0                                              
+#   begin_time                   time                 64    4940                                             
+#   end_time                     time                 64    5044                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO axi4_master_sequence.sv(24) @ 5044: uvm_test_top.env.master_agent.master_seqr@@master_seq [transmiter sequence ] Transaction Received: ---------------------------------------------------------------------------------------------------------------
+# Name                           Type                  Size  Value                                               
+# ---------------------------------------------------------------------------------------------------------------
+# req                            axi4_master_seq_item  -     @1018                                               
+#   clk_count                    integral              32    'ha                                                 
+#   data                         da(integral)          0     -                                                   
+#   id                           integral              7     'h7b                                                
+#   dest                         integral              4     'h1                                                 
+#   size                         integral              6     'h4                                                 
+#   tstrb                        da(integral)          0     -                                                   
+#   tkeep                        da(integral)          0     -                                                   
+#   begin_time                   time                  64    4556                                                
+#   end_time                     time                  64    5044                                                
+#   depth                        int                   32    'd2                                                 
+#   parent sequence (name)       string                10    master_seq                                          
+#   parent sequence (full name)  string                52    uvm_test_top.env.master_agent.master_seqr.master_seq
+#   sequencer                    string                41    uvm_test_top.env.master_agent.master_seqr           
+# ---------------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# leaving from master driver in axi task
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# UVM_INFO axi4_slave_sequence.sv(18) @ 5188: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @1034                                            
+#   clk_count                    integral             32    'hb                                              
+#   begin_time                   time                 64    5044                                             
+#   end_time                     time                 64    5188                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# leaving from master driver in axi task
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# UVM_INFO axi4_slave_sequence.sv(18) @ 5332: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @1042                                            
+#   clk_count                    integral             32    'h5                                              
+#   begin_time                   time                 64    5188                                             
+#   end_time                     time                 64    5332                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# leaving from master driver in axi task
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# UVM_INFO axi4_slave_sequence.sv(18) @ 5476: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @1046                                            
+#   clk_count                    integral             32    'hd                                              
+#   begin_time                   time                 64    5332                                             
+#   end_time                     time                 64    5476                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# leaving from master driver in axi task
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# UVM_INFO axi4_slave_sequence.sv(18) @ 5620: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @1050                                            
+#   clk_count                    integral             32    'h7                                              
+#   begin_time                   time                 64    5476                                             
+#   end_time                     time                 64    5620                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# enetered ready
+# leaving from master driver in axi task
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# UVM_INFO axi4_slave_sequence.sv(18) @ 5844: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @1054                                            
+#   clk_count                    integral             32    'h9                                              
+#   begin_time                   time                 64    5620                                             
+#   end_time                     time                 64    5844                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# leaving from master driver in axi task
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# UVM_INFO axi4_slave_sequence.sv(18) @ 5988: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @1058                                            
+#   clk_count                    integral             32    'hd                                              
+#   begin_time                   time                 64    5844                                             
+#   end_time                     time                 64    5988                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# enetred into drive axi master
+# leaving from master driver in axi task
+# leavig for next transaction from master driver
+# enetering into master driver
+# leaving from slave driver for next transaction
+# entering into slave driver 
+# UVM_INFO axi4_master_sequence.sv(24) @ 6132: uvm_test_top.env.master_agent.master_seqr@@master_seq [transmiter sequence ] Transaction Received: ---------------------------------------------------------------------------------------------------------------
+# Name                           Type                  Size  Value                                               
+# ---------------------------------------------------------------------------------------------------------------
+# req                            axi4_master_seq_item  -     @1038                                               
+#   clk_count                    integral              32    'h10                                                
+#   data                         da(integral)          0     -                                                   
+#   id                           integral              7     'h1                                                 
+#   dest                         integral              4     'h5                                                 
+#   size                         integral              6     'h7                                                 
+#   tstrb                        da(integral)          0     -                                                   
+#   tkeep                        da(integral)          0     -                                                   
+#   begin_time                   time                  64    5044                                                
+#   end_time                     time                  64    6132                                                
+#   depth                        int                   32    'd2                                                 
+#   parent sequence (name)       string                10    master_seq                                          
+#   parent sequence (full name)  string                52    uvm_test_top.env.master_agent.master_seqr.master_seq
+#   sequencer                    string                41    uvm_test_top.env.master_agent.master_seqr           
+# ---------------------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO axi4_slave_sequence.sv(18) @ 6132: uvm_test_top.env.slave_agent.slave_seqr@@slave_seq [receiver sequence ] Transaction Received: -----------------------------------------------------------------------------------------------------------
+# Name                           Type                 Size  Value                                            
+# -----------------------------------------------------------------------------------------------------------
+# req                            axi4_slave_seq_item  -     @1062                                            
+#   clk_count                    integral             32    'h2                                              
+#   begin_time                   time                 64    5988                                             
+#   end_time                     time                 64    6132                                             
+#   depth                        int                  32    'd2                                              
+#   parent sequence (name)       string               9     slave_seq                                        
+#   parent sequence (full name)  string               49    uvm_test_top.env.slave_agent.slave_seqr.slave_seq
+#   sequencer                    string               39    uvm_test_top.env.slave_agent.slave_seqr          
+# -----------------------------------------------------------------------------------------------------------
+# 
+# leaving from seq start of master and slave
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 6132: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   61
+# UVM_WARNING :   10
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [AGENT]     2
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [TPRGED]    10
+# [receiver sequence ]    45
+# [transmiter sequence ]    10
+# ** Note: $finish    : D:/questa_sim/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 6132 ns  Iteration: 63  Instance: /top
+# End time: 14:20:52 on Feb 21,2024, Elapsed time: 0:00:25
+# Errors: 0, Warnings: 22

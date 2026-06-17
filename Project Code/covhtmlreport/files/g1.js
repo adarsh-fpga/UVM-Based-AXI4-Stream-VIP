@@ -1,0 +1,2 @@
+var g_data = {"8":{"pr":"/top/inf","ty":1,"cvgs":[{"h":["\\/top/inf/stm ",2,1,16,9],"sc":[1,68],"cov":[154,54,51.30],"opts":{"goal":"100"}},{"h":["/top/inf/stream",1,1,9],"sc":[1,57],"cov":[154,54,51.30],"opts":{"goal":"100"}}]},"1":{"pr":"work.axi_intf","ty":0,"cvgs":[{"h":["\\/top/inf/stm ",2,1,35,28],"sc":[1,68],"cov":[154,54,51.30],"opts":{"goal":"100"}},{"h":["work.axi_intf::stream",1,1,28],"sc":[1,57],"cov":[154,54,51.30],"opts":{"goal":"100"}}]}};
+processCovergroupsData(g_data);
